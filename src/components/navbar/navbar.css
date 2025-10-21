@@ -1,0 +1,42 @@
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  background-color: #222;
+  padding: 1rem;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  position: relative; /* Necesario para posicionar el badge dentro */
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Esto ya lo tenías, pero lo dejamos igual */
+span {
+  color: white;
+  margin-left: 1rem;
+}
+
+/* 🎯 NUEVO: estilo del numerito del carrito */
+.carrito-badge {
+  background-color: red;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 3px 7px;
+  position: absolute;
+  top: -8px; /* Ajusta si el número queda muy alto o bajo */
+  right: -12px; /* Ajusta según la palabra o ícono */
+}
+
+.producto-nombre {
+  color: black; /* o el color que quieras */
+  font-weight: 500;
+}
